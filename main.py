@@ -586,27 +586,130 @@
 
 # Stop when user enters n.
 
-import random
+# import random
 
-right= random.randint(1,6)
+# right= random.randint(1,6)
 
-permission=input("🎲 Do you want to Roll ? (y/n) ").strip()
+# permission=input("🎲 Do you want to Roll ? (y/n) ").strip().lower()
 
-if permission=='y' or permission=="Y":
-  roll_count = 1
-  print("Congratulations you have entered the game")
-  print(f"here is your result:{roll_count} --> {random.randint(1,6)}")
-  while True:
-    user_input=input("Roll again ? (y/n) ").strip()
-    if user_input=="y" or user_input=="Y":
-     roll_count+=1
-     print(f"roll count: {roll_count} -> {random.randint(1,6)}")
-    elif user_input=="n" or user_input=="N":
-     print(f"Its Stopped thanks for playing you rolled {roll_count} times")
-     break
-    else:
-     print("Enter the correct input")
-else:
- print("No issues, Thanks")     
+# if permission=='y':
+#   roll_count = 1
+#   print("Congratulations you have entered the game")
+#   print(f"here is your result:{roll_count} --> {random.randint(1,6)}")
+#   while True:
+#     user_input=input("Roll again ? (y/n) ").strip().lower()
+#     if user_input=="y":
+#      roll_count+=1
+#      print(f"Roll: {roll_count} -> {random.randint(1,6)}")
+#     elif user_input=="n":
+#      print(f"Its Stopped thanks for playing you rolled {roll_count} times")
+#      break
+#     else:
+#      print("Enter the correct input")
+# else:
+#  print("No issues, Thanks")     
 
-print("hello")
+
+# Functions: Bloack of code that can be executed by calling a function.
+# built in function like print(), input(), len()
+
+# ex: print("Hello how are you")
+
+# def hello_function():
+#   print("This is a Hello Function,")
+
+# hello_function()
+
+# def sum(a,b,c,d,e):   # here a, b,c,d,e are parameters ( variables listed inside the function)
+#   print(f"The sum of yur number is {a+b+c+d+e}")
+
+# sum(1,2,3,4,5)  # 1,2,3,4,5 are arguements
+# sum(2,3,4,5,6)
+
+
+# def greet(name):
+#   print(f"Hello {name}") 
+
+# greet("Rohit kaushik")
+
+# def mul(a,b):
+#   print(a*b)
+
+# mul(12,11)
+
+# position arguement
+
+# def add(a,b):
+#   print(a+b)
+
+# add(1,2)
+
+#keyword arguement
+
+# def greet(name,age):
+#   print(f"Hello {name} your age is {age}")
+
+# greet (age=26,name="Rohit")     # age, name are keywords here
+
+#Default arguement
+
+# def mul_of_10(a,b=10):    # non-default param must be first come ( order is imp here) a= non-fault, b= default
+#   print(f"multiplication is {a*b}")
+
+# mul_of_10(4,4)
+
+# check if the string is palindrome or not
+
+# def palindrome(string):
+  
+#   string1=string
+  
+#   string=string.strip().lower()
+  
+#   revered_string=""
+
+#   len_of_string=len(string)
+
+#   while len_of_string>0:
+#     revered_string+=string[len_of_string-1]
+#     len_of_string-=1
+
+#   if string==revered_string:
+#     print(f"{string1} is palindrome")
+#   else:
+#     print(f"{ string1} is not palindrome")  
+   
+# palindrome("aDaaa")
+# palindrome("NaMan")      
+# palindrome("AlLA")      
+# palindrome("BOb")
+
+# def hello():
+#   print("Hello how are you")
+
+# hello()    
+
+# use of return : It just return the value of the function to where we called it, it will not show unless we use print function to print the output.
+
+# def hello():
+#   return "Hello how are you"    
+
+# hello()
+
+# Data Structures
+
+# print(hello())
+
+a=[1,2,15,16,17]
+
+# Traversing of list 
+# # 1. using index
+
+# for i in range(len(a)):
+#   print(a[i])
+
+# # 2. Directly values
+
+# for i in a:
+#   print(i)  
+
